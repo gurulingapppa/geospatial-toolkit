@@ -1,0 +1,16 @@
+numpy
+pandas
+scipy
+rasterio
+geopandas
+pyproj
+shapely
+rasterstats
+# optional: STAC search / loading
+pystac-client
+planetary-computer
+odc-stac
+xarray
+rioxarray
+# demo figures
+matplotlib
